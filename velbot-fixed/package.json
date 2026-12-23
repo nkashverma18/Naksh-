@@ -1,0 +1,32 @@
+{
+  "name": "veltrix",
+  "version": "1.0.0",
+  "description": "Veltrix \u2014 Next-Generation All-in-One Discord Bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsc && node dist/index.js",
+    "build": "tsc",
+    "start": "node index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "moderation",
+    "security",
+    "antinuke",
+    "tickets"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/sql.js": "^1.16.1",
+    "typescript": "^5.9.3"
+  }
+}
