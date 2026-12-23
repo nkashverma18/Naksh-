@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0618"/><stop offset="0.55" stop-color="#1e1033"/><stop offset="1" stop-color="#3b1470"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#8b5cf6" stroke-opacity="0.10" stroke-width="1"/></pattern>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/><rect width="1024" height="1024" fill="url(#grid)"/>
+<circle cx="512" cy="512" r="380" fill="#8b5cf6" opacity="0.10"/>
+<g transform="translate(512 512) scale(6.4)" filter="url(#glow)">
+<path d="M0 -48 L42 -30 L42 8 Q42 38 0 52 Q-42 38 -42 8 L-42 -30 Z" fill="#12081f" stroke="url(#neon)" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-22 -18 L0 26 L22 -18" fill="none" stroke="url(#neon)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-30 -30 L-30 -20 M30 -30 L30 -20" stroke="#c084fc" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</g>
+</svg>
